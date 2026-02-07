@@ -1,0 +1,50 @@
+# Task: LLM Stock Moat Analysis
+
+## Status
+- [x] Initialize Project Structure <!-- id: 0 -->
+    - [x] Create `llm_moat_analysis` directory in workspace <!-- id: 1 -->
+    - [x] Verify dependencies (langchain, ollama, sec-edgar-downloader) <!-- id: 2 -->
+- [x] Develop Data Pipeline <!-- id: 3 -->
+    - [x] Create `stock_analysis.py` to orchestrate data loading and analysis <!-- id: 4 -->
+    - [x] Download/parse 10-K filings <!-- id: 5 -->
+- [x] Develop Moat Analysis Agent <!-- id: 6 -->
+    - [x] Design System Prompt for Moat Analysis (Buffett-style) <!-- id: 7 -->
+    - [x] Implement `moat_analyzer` logic using Ollama API <!-- id: 8 -->
+    - [x] Test prompt with one stock <!-- id: 9 -->
+- [x] Execution Phase (Iter 1: Qwen3) <!-- id: 10 -->
+    - [x] Run analysis on Top 20 Small Cap stocks <!-- id: 11 -->
+    - [x] Compile results into Report <!-- id: 12 -->
+- [x] Verification (Iter 1) <!-- id: 13 -->
+    - [x] Verify output consistency <!-- id: 14 -->
+    - [x] User Review <!-- id: 15 -->
+- [x] Visualization <!-- id: 16 -->
+    - [x] Filter valid analysis data <!-- id: 17 -->
+    - [x] Create `moat_dashboard.html` for visual comparison <!-- id: 18 -->
+    - [x] Verify dashboard with browser <!-- id: 19 -->
+- [x] Execution Phase (Iter 2: GPT-OSS-120B) <!-- id: 20 -->
+    - [x] Run analysis with `gpt-oss:120b` <!-- id: 21 -->
+    - [x] Compare results with Iter 1 <!-- id: 22 -->
+    - [x] Update Dashboard to show comparison <!-- id: 23 -->
+- [/] Committee Analysis (Iter 3) <!-- id: 24 -->
+    - [x] Create `committee_analysis.py` <!-- id: 25 -->
+    - [x] Run Peer Review & Synthesis <!-- id: 26 -->
+    - [x] Update Dashboard with Consensus <!-- id: 27 -->
+- [/] Committee Analysis (Iter 4: Llama 3.3 Upgrade) <!-- id: 28 -->
+    - [x] Download `llama3.3` <!-- id: 29 -->
+    - [x] Run Independent Analysis with `llama3.3` <!-- id: 30 -->
+    - [x] Re-run Committee (Batched: Llama 3.3 -> GPT-120B) <!-- id: 31 -->
+    - [x] Update Dashboard <!-- id: 32 -->
+- [x] Analysis: JBSS Performance <!-- id: 33 -->
+    - [x] Consult CIO on Commodity Cycles <!-- id: 34 -->
+    - [x] Update Walkthrough with Case Study <!-- id: 35 -->
+- [x] Execution Phase (Iter 5: Growth Picks) <!-- id: 36 -->
+    - [x] Create `growth_picks.csv` <!-- id: 37 -->
+    - [x] Run Pipeline (Batched) <!-- id: 38 -->
+    - [x] Verify Dashboard <!-- id: 39 -->
+- [x] Project Cleanup <!-- id: 40 -->
+    - [x] Separate Code/Data (`data/`, `outputs/`) <!-- id: 41 -->
+    - [x] Update Scripts for relative paths <!-- id: 42 -->
+    - [x] Create `.gitignore` and `requirements.txt` <!-- id: 43 -->
+- [x] Deployment <!-- id: 44 -->
+    - [x] Initialize Git & Link Remote (`https://github.com/sstww/stock-moat-analysis.git`) <!-- id: 45 -->
+    - [x] Push to Main (User Manual Step - Auth Required) <!-- id: 46 -->

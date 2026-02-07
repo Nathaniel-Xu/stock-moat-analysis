@@ -1,0 +1,8 @@
+pandas
+langchain
+langchain_community
+langchain_ollama
+sec-edgar-downloader
+beautifulsoup4
+lxml
+requests
